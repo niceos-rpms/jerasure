@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://jerasure.org/jerasure/jerasure"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "jerasure",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jerasure"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e98a51579c1a31022364f7fab5f8fb088075dea7bca4b3796b74d7355ed570d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "09a6c537ad0ece39ec27b2e905d091cc92189258754de6a7b49339410c1e1cef"
+        }
+      ],
+      "purl": "pkg:rpm/jerasure@2.0-1",
+      "type": "library",
+      "version": "2.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6ca93728a815cf6af0c0cbb05f6b6743d58053f4f8c6cab6ceb8de865e2b66a2"
+        }
+      ],
+      "name": "jerasure-2.0.tar",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "jerasure-2.0.tar"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "jerasure-2.0.tar"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://jerasure.org/jerasure/jerasure"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "jerasure",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "jerasure"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9e98a51579c1a31022364f7fab5f8fb088075dea7bca4b3796b74d7355ed570d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "09a6c537ad0ece39ec27b2e905d091cc92189258754de6a7b49339410c1e1cef"
+        }
+      ],
+      "purl": "pkg:rpm/jerasure@2.0-1",
+      "type": "library",
+      "version": "2.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "jerasure-2.0.tar",
+      "gost12": "b24ae4af7ab403de455d0d313f48e9f949f0da44ee1835f6465c6723c677fc4d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "jerasure-2.0.tar",
+      "remote_url": null,
+      "sha256": "6ca93728a815cf6af0c0cbb05f6b6743d58053f4f8c6cab6ceb8de865e2b66a2",
+      "size": 983040,
+      "token": "jerasure-2.0.tar",
+      "wanted": "jerasure-2.0.tar"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "jerasure",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0-1",
+    "name": "jerasure",
+    "release": "1",
+    "version": "2.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "jerasure.spec",
+    "gost12": "aaec757d8e1bf2cb3b300c1833adc8c743411aa378d826300f3c87e8c16eddbc",
+    "preprocessed_sha256": "c18e383ebfde992e9e760d2ef688577881b1d1db04930887b79dcd94f060bb36",
+    "sha256": "9e98a51579c1a31022364f7fab5f8fb088075dea7bca4b3796b74d7355ed570d"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:jerasure:jerasure:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libgf-complete-devel",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "libjerasure = 2.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/jerasure@2.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "09a6c537ad0ece39ec27b2e905d091cc92189258754de6a7b49339410c1e1cef",
+  "metadata_format": 2,
+  "package_dir": "jerasure",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/jerasure.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "jerasure-2.0.tar",
+        "gost12": "b24ae4af7ab403de455d0d313f48e9f949f0da44ee1835f6465c6723c677fc4d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "jerasure-2.0.tar",
+        "remote_url": null,
+        "sha256": "6ca93728a815cf6af0c0cbb05f6b6743d58053f4f8c6cab6ceb8de865e2b66a2",
+        "size": 983040,
+        "token": "jerasure-2.0.tar",
+        "wanted": "jerasure-2.0.tar"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0-1",
+    "gost12": "aaec757d8e1bf2cb3b300c1833adc8c743411aa378d826300f3c87e8c16eddbc",
+    "license": "BSD-3-Clause",
+    "name_tag": "jerasure",
+    "preprocessed_sha256": "c18e383ebfde992e9e760d2ef688577881b1d1db04930887b79dcd94f060bb36",
+    "release": "1",
+    "sha256": "9e98a51579c1a31022364f7fab5f8fb088075dea7bca4b3796b74d7355ed570d",
+    "summary": "Forward error correction erasure channel library",
+    "url": "http://jerasure.org/jerasure/jerasure",
+    "version": "2.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "jerasure.org"
+    ]
+  }
+}
